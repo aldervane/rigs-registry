@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-01T02:01:14.784Z",
+  "generatedAt": "2026-12-02T02:26:13.627Z",
   "marketplace": "rigs",
   "registryRepo": "redyasar10-web/rigs-registry",
   "topic": "claude-rig",
@@ -11,8 +11,8 @@
       "name": "marketingskills",
       "tier": "A",
       "listable": true,
-      "publishSha": "2bf95edb4ebd37198ab7fd18b99ba95c2145ec64",
-      "headSha": "2bf95edb4ebd37198ab7fd18b99ba95c2145ec64",
+      "publishSha": "68882ca594fc09dccb6385118df4b06ded66a26e",
+      "headSha": "68882ca594fc09dccb6385118df4b06ded66a26e",
       "servingStale": false,
       "health": "ok",
       "description": "Marketing skills for AI agents — conversion optimization, copywriting, SEO, paid ads, ad creative, and growth",
@@ -300,14 +300,14 @@
           "description": "When the user wants to create video with AI tools or code, or asks which approach to use (screen recording, AI avatar, generated, or templated) or how to make videos repeatably: product demos, AI generation (Veo, Sora, HeyGen), programmatic video with Remotion. For what to post, see social. For video ads, see ad-creative."
         }
       ],
-      "stars": 63620,
-      "pushedAt": "2026-11-26T17:57:51Z",
+      "stars": 63829,
+      "pushedAt": "2026-12-01T19:23:51Z",
       "createdAt": "2026-01-15T19:45:23Z",
       "license": "MIT",
       "isFork": false,
       "isDerivative": false,
       "stale": false,
-      "score": 0.881
+      "score": 0.884
     },
     {
       "slug": "everything-claude-code",
@@ -2958,8 +2958,8 @@
           "description": "Convene a four-voice council for ambiguous decisions, tradeoffs, and go/no-go calls. Use when multiple valid paths exist and you need structured disagreement before choosing."
         }
       ],
-      "stars": 313721,
-      "pushedAt": "2026-11-30T04:56:54Z",
+      "stars": 314613,
+      "pushedAt": "2026-12-01T22:33:12Z",
       "createdAt": "2026-01-18T00:51:51Z",
       "license": "MIT",
       "isFork": false,
@@ -3661,13 +3661,13 @@
         }
       ],
       "stars": 44,
-      "pushedAt": "2026-11-25T21:36:25Z",
+      "pushedAt": "2026-12-01T09:28:45Z",
       "createdAt": "2026-02-19T10:47:36Z",
       "license": "MIT",
       "isFork": false,
       "isDerivative": false,
       "stale": false,
-      "score": 0.715
+      "score": 0.717
     },
     {
       "slug": "alloydb",
@@ -3796,7 +3796,7 @@
       "isFork": false,
       "isDerivative": false,
       "stale": false,
-      "score": 0.638
+      "score": 0.637
     },
     {
       "slug": "alloydb-omni",
