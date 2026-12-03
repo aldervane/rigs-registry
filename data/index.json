@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-02T02:26:13.627Z",
+  "generatedAt": "2026-12-03T07:17:29.239Z",
   "marketplace": "rigs",
   "registryRepo": "redyasar10-web/rigs-registry",
   "topic": "claude-rig",
@@ -300,8 +300,8 @@
           "description": "When the user wants to create video with AI tools or code, or asks which approach to use (screen recording, AI avatar, generated, or templated) or how to make videos repeatably: product demos, AI generation (Veo, Sora, HeyGen), programmatic video with Remotion. For what to post, see social. For video ads, see ad-creative."
         }
       ],
-      "stars": 63829,
-      "pushedAt": "2026-12-01T19:23:51Z",
+      "stars": 64072,
+      "pushedAt": "2026-12-03T01:48:50Z",
       "createdAt": "2026-01-15T19:45:23Z",
       "license": "MIT",
       "isFork": false,
@@ -2958,7 +2958,7 @@
           "description": "Convene a four-voice council for ambiguous decisions, tradeoffs, and go/no-go calls. Use when multiple valid paths exist and you need structured disagreement before choosing."
         }
       ],
-      "stars": 314613,
+      "stars": 315480,
       "pushedAt": "2026-12-01T22:33:12Z",
       "createdAt": "2026-01-18T00:51:51Z",
       "license": "MIT",
@@ -3603,7 +3603,7 @@
       "isFork": false,
       "isDerivative": false,
       "stale": false,
-      "score": 0.73
+      "score": 0.729
     },
     {
       "slug": "apollo-mcp-plugin",
@@ -3612,8 +3612,8 @@
       "name": "apollo-mcp-plugin",
       "tier": "A",
       "listable": true,
-      "publishSha": "2fee9ace16c40bc2ff96214c1a68777fe73b3826",
-      "headSha": "2fee9ace16c40bc2ff96214c1a68777fe73b3826",
+      "publishSha": "f18fb6eb871391395a9ffc8841344810f793bda7",
+      "headSha": "f18fb6eb871391395a9ffc8841344810f793bda7",
       "servingStale": false,
       "health": "ok",
       "description": "Prospect, enrich leads, load outreach sequences, and query sales analytics with Apollo.io — one-click MCP server integration for Claude Code and Cowork.",
@@ -3660,14 +3660,14 @@
           "description": "Find leads matching criteria and bulk-add them to an Apollo outreach sequence. Handles enrichment, contact creation, deduplication, and enrollment in one flow."
         }
       ],
-      "stars": 44,
-      "pushedAt": "2026-12-01T09:28:45Z",
+      "stars": 45,
+      "pushedAt": "2026-12-03T06:33:48Z",
       "createdAt": "2026-02-19T10:47:36Z",
       "license": "MIT",
       "isFork": false,
       "isDerivative": false,
       "stale": false,
-      "score": 0.717
+      "score": 0.719
     },
     {
       "slug": "alloydb",
@@ -3716,7 +3716,7 @@
       "isFork": false,
       "isDerivative": false,
       "stale": false,
-      "score": 0.692
+      "score": 0.691
     },
     {
       "slug": "agentforce-adlc",
@@ -3789,7 +3789,7 @@
           "name": "README"
         }
       ],
-      "stars": 122,
+      "stars": 123,
       "pushedAt": "2026-09-12T23:48:39Z",
       "createdAt": "2026-04-10T17:11:28Z",
       "license": "NOASSERTION",
@@ -3843,7 +3843,7 @@
       "isFork": false,
       "isDerivative": false,
       "stale": false,
-      "score": 0.591
+      "score": 0.59
     },
     {
       "slug": "aikido-claude-plugin",
@@ -3904,7 +3904,7 @@
       "isFork": false,
       "isDerivative": false,
       "stale": false,
-      "score": 0.581
+      "score": 0.58
     }
   ]
 }
