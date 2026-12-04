@@ -245,10 +245,10 @@
       "health": "ok",
       "consecutiveFailures": 0,
       "lastGoodSha": "f18fb6eb871391395a9ffc8841344810f793bda7",
-      "lastGoodAt": "2026-12-04T07:55:19.660Z",
-      "lastSeenPush": "2026-12-04T05:37:47Z",
+      "lastGoodAt": "2026-12-04T20:49:24.709Z",
+      "lastSeenPush": "2026-12-04T19:14:18Z",
       "firstIndexedAt": "2026-07-26T23:33:45.359Z",
-      "lastCheckedAt": "2026-12-04T07:55:19.660Z",
+      "lastCheckedAt": "2026-12-04T20:49:24.709Z",
       "goneAt": null,
       "componentHashes": [
         "79d024c4a6968d9ee39ba5cc0c1ad48cd91ea304c7383ce77a8f5b7da7f56020",
