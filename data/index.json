@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-03T07:17:29.239Z",
+  "generatedAt": "2026-12-04T07:55:19.660Z",
   "marketplace": "rigs",
   "registryRepo": "redyasar10-web/rigs-registry",
   "topic": "claude-rig",
@@ -300,8 +300,8 @@
           "description": "When the user wants to create video with AI tools or code, or asks which approach to use (screen recording, AI avatar, generated, or templated) or how to make videos repeatably: product demos, AI generation (Veo, Sora, HeyGen), programmatic video with Remotion. For what to post, see social. For video ads, see ad-creative."
         }
       ],
-      "stars": 64072,
-      "pushedAt": "2026-12-03T01:48:50Z",
+      "stars": 64252,
+      "pushedAt": "2026-12-03T19:59:49Z",
       "createdAt": "2026-01-15T19:45:23Z",
       "license": "MIT",
       "isFork": false,
@@ -2958,7 +2958,7 @@
           "description": "Convene a four-voice council for ambiguous decisions, tradeoffs, and go/no-go calls. Use when multiple valid paths exist and you need structured disagreement before choosing."
         }
       ],
-      "stars": 315480,
+      "stars": 316128,
       "pushedAt": "2026-12-01T22:33:12Z",
       "createdAt": "2026-01-18T00:51:51Z",
       "license": "MIT",
@@ -3661,7 +3661,7 @@
         }
       ],
       "stars": 45,
-      "pushedAt": "2026-12-03T06:33:48Z",
+      "pushedAt": "2026-12-04T05:37:47Z",
       "createdAt": "2026-02-19T10:47:36Z",
       "license": "MIT",
       "isFork": false,
@@ -3676,20 +3676,20 @@
       "name": "alloydb-plugin",
       "tier": "A",
       "listable": true,
-      "publishSha": "f4f1bc4af277d16008669477cd3a46da86100955",
-      "headSha": "f4f1bc4af277d16008669477cd3a46da86100955",
+      "publishSha": "10ec35a84c05a8025376b518cc8ac7c22b6a2ae2",
+      "headSha": "10ec35a84c05a8025376b518cc8ac7c22b6a2ae2",
       "servingStale": false,
       "health": "ok",
       "description": "Create, connect, and interact with an AlloyDB for PostgreSQL database and data.",
       "counts": {
-        "skill": 2,
+        "skill": 3,
         "agent": 0,
         "command": 0,
         "hook": 0,
         "mcp": 1
       },
-      "componentTotal": 3,
-      "rawFileCount": 3,
+      "componentTotal": 4,
+      "rawFileCount": 4,
       "droppedMirror": 0,
       "warnings": [],
       "rejectReasons": [],
@@ -3705,18 +3705,23 @@
         },
         {
           "kind": "skill",
+          "name": "alloydb-ai-search",
+          "description": "Provides SQL templates and guidance for finding rows by meaning (semantic search) and for combining meaning with keyword matches (hybrid search, fused with Reciprocal Rank Fusion) in AlloyDB for PostgreSQL tables, including choosing the embedding model and vector size. Use when the user asks to search a table for rows about a topic, to run semantic, vector similarity, or hybrid search, or to make a table searchable by meaning. Don't use for finding rows similar to an existing row, for administering clusters, instances, backups, or users, or for non-search DDL/DML."
+        },
+        {
+          "kind": "skill",
           "name": "alloydb-express",
           "description": "Provisions AlloyDB Express clusters and 1-vCPU ZONAL primary instances for rapid, low-cost non-production PostgreSQL 18 workloads over Private Service Connect (PSC) or Public DNS, with scale-to-zero cost optimization. Use when the user asks to spin up a quick prototype, build a proof of concept (POC), try out a feature in a sandbox, or set up a development or staging AlloyDB database while minimizing compute costs or avoiding an always-on cluster. Don't use for production workloads requiring REGIONAL availability type, read pools, continuous backup or point-in-time recovery, CMEK, VPC peering, instances over 2 vCPUs, storage over 20 GB, inspecting existing clusters or instances, or querying and indexing tables."
         }
       ],
       "stars": 25,
-      "pushedAt": "2026-11-20T20:32:55Z",
+      "pushedAt": "2026-12-03T22:37:57Z",
       "createdAt": "2025-09-12T15:32:54Z",
       "license": "Apache-2.0",
       "isFork": false,
       "isDerivative": false,
       "stale": false,
-      "score": 0.691
+      "score": 0.705
     },
     {
       "slug": "agentforce-adlc",
@@ -3789,7 +3794,7 @@
           "name": "README"
         }
       ],
-      "stars": 123,
+      "stars": 124,
       "pushedAt": "2026-09-12T23:48:39Z",
       "createdAt": "2026-04-10T17:11:28Z",
       "license": "NOASSERTION",

@@ -6,10 +6,10 @@
       "health": "ok",
       "consecutiveFailures": 0,
       "lastGoodSha": "68882ca594fc09dccb6385118df4b06ded66a26e",
-      "lastGoodAt": "2026-12-03T07:17:29.239Z",
-      "lastSeenPush": "2026-12-03T01:48:50Z",
+      "lastGoodAt": "2026-12-04T07:55:19.660Z",
+      "lastSeenPush": "2026-12-03T19:59:49Z",
       "firstIndexedAt": "2026-07-26T23:33:45.359Z",
-      "lastCheckedAt": "2026-12-03T07:17:29.239Z",
+      "lastCheckedAt": "2026-12-04T07:55:19.660Z",
       "goneAt": null,
       "componentHashes": [
         "165d7e77c984a90a1bdfb2349f2cb57fc144dd357ddf69bd3c85828e0355c547",
@@ -245,10 +245,10 @@
       "health": "ok",
       "consecutiveFailures": 0,
       "lastGoodSha": "f18fb6eb871391395a9ffc8841344810f793bda7",
-      "lastGoodAt": "2026-12-03T07:17:29.239Z",
-      "lastSeenPush": "2026-12-03T06:33:48Z",
+      "lastGoodAt": "2026-12-04T07:55:19.660Z",
+      "lastSeenPush": "2026-12-04T05:37:47Z",
       "firstIndexedAt": "2026-07-26T23:33:45.359Z",
-      "lastCheckedAt": "2026-12-03T07:17:29.239Z",
+      "lastCheckedAt": "2026-12-04T07:55:19.660Z",
       "goneAt": null,
       "componentHashes": [
         "79d024c4a6968d9ee39ba5cc0c1ad48cd91ea304c7383ce77a8f5b7da7f56020",
@@ -797,16 +797,17 @@
     "GoogleCloudPlatform/alloydb-plugin": {
       "health": "ok",
       "consecutiveFailures": 0,
-      "lastGoodSha": "f4f1bc4af277d16008669477cd3a46da86100955",
-      "lastGoodAt": "2026-11-21T07:05:36.521Z",
-      "lastSeenPush": "2026-11-20T20:32:55Z",
+      "lastGoodSha": "10ec35a84c05a8025376b518cc8ac7c22b6a2ae2",
+      "lastGoodAt": "2026-12-04T07:55:19.660Z",
+      "lastSeenPush": "2026-12-03T22:37:57Z",
       "firstIndexedAt": "2026-07-26T23:33:45.359Z",
-      "lastCheckedAt": "2026-11-21T07:05:36.521Z",
+      "lastCheckedAt": "2026-12-04T07:55:19.660Z",
       "goneAt": null,
       "componentHashes": [
         "facd5518ce097e3ce8eee8511773eff3212ffcfab6d01dcbe43d718feebc53d4",
         "23f08e5c8b9c803b8f25949cdf4fee04dce40fe7df31d4f9003b1881d2ff404c",
-        "4eaf174f75d076ce41bfb4ed2a669a7dfa13d3d68426efb0c61a02f42d6e7878"
+        "9d9f72fdac210d8fbe408f25e90be4a50c21d2e3b3b1a1165a0709cdfb889795",
+        "0b788948638c574814ff2e9622ef72872a8cabc7934ff90ebd1467acf18cced0"
       ]
     },
     "GoogleCloudPlatform/alloydb-omni-plugin": {
