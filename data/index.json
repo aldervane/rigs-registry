@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-06T07:30:34.101Z",
+  "generatedAt": "2026-12-06T20:29:52.552Z",
   "marketplace": "rigs",
   "registryRepo": "redyasar10-web/rigs-registry",
   "topic": "claude-rig",
@@ -300,8 +300,8 @@
           "description": "When the user wants to create video with AI tools or code, or asks which approach to use (screen recording, AI avatar, generated, or templated) or how to make videos repeatably: product demos, AI generation (Veo, Sora, HeyGen), programmatic video with Remotion. For what to post, see social. For video ads, see ad-creative."
         }
       ],
-      "stars": 64617,
-      "pushedAt": "2026-12-05T00:35:07Z",
+      "stars": 64758,
+      "pushedAt": "2026-12-06T11:04:09Z",
       "createdAt": "2026-01-15T19:45:23Z",
       "license": "MIT",
       "isFork": false,
@@ -2958,7 +2958,7 @@
           "description": "Convene a four-voice council for ambiguous decisions, tradeoffs, and go/no-go calls. Use when multiple valid paths exist and you need structured disagreement before choosing."
         }
       ],
-      "stars": 317265,
+      "stars": 317632,
       "pushedAt": "2026-12-01T22:33:12Z",
       "createdAt": "2026-01-18T00:51:51Z",
       "license": "MIT",
@@ -3667,7 +3667,7 @@
       "isFork": false,
       "isDerivative": false,
       "stale": false,
-      "score": 0.719
+      "score": 0.718
     },
     {
       "slug": "alloydb",
@@ -3801,7 +3801,7 @@
       "isFork": false,
       "isDerivative": false,
       "stale": false,
-      "score": 0.637
+      "score": 0.636
     },
     {
       "slug": "alloydb-omni",
