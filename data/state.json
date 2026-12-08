@@ -71,10 +71,10 @@
       "health": "ok",
       "consecutiveFailures": 0,
       "lastGoodSha": "09bf1539d41f9ff355ba3eb5d05d4a75813423bb",
-      "lastGoodAt": "2026-09-13T04:47:02.451Z",
-      "lastSeenPush": "2026-09-12T23:48:39Z",
+      "lastGoodAt": "2026-12-08T18:23:37.083Z",
+      "lastSeenPush": "2026-12-08T06:45:18Z",
       "firstIndexedAt": "2026-07-26T23:33:45.359Z",
-      "lastCheckedAt": "2026-09-13T04:47:02.451Z",
+      "lastCheckedAt": "2026-12-08T18:23:37.083Z",
       "goneAt": null,
       "componentHashes": [
         "6686ed12a227f993ea26a497aa4ec6f0fecb08ac6bf1b5cd67990341e1839ef9",
@@ -244,19 +244,20 @@
     "apolloio/apollo-mcp-plugin": {
       "health": "ok",
       "consecutiveFailures": 0,
-      "lastGoodSha": "f18fb6eb871391395a9ffc8841344810f793bda7",
-      "lastGoodAt": "2026-12-04T20:49:24.709Z",
-      "lastSeenPush": "2026-12-04T19:14:18Z",
+      "lastGoodSha": "e4fcd6fe211a20ad40f88e3778b5cd1db17b45e6",
+      "lastGoodAt": "2026-12-08T18:23:37.083Z",
+      "lastSeenPush": "2026-12-08T09:01:56Z",
       "firstIndexedAt": "2026-07-26T23:33:45.359Z",
-      "lastCheckedAt": "2026-12-04T20:49:24.709Z",
+      "lastCheckedAt": "2026-12-08T18:23:37.083Z",
       "goneAt": null,
       "componentHashes": [
         "79d024c4a6968d9ee39ba5cc0c1ad48cd91ea304c7383ce77a8f5b7da7f56020",
-        "0914768f7f3c9c1b8d7b2accf48fd197dba12dbd2bf0ac168a37d5920f0304a8",
-        "ec6ecf6de2defad28a23ccfc04631d2b44a0383f42c29ef3de3bb8fb92551026",
+        "7f49c4ac62507bf8827151349b2722ebcaa6c7655c8d54802a0053208e4b0e1f",
+        "b0a254fff44e1c3381fee906856ecb289c8023111c901077bcb8c54449fd29ad",
         "da3840f3bca2b3a091b7cebc17d3f2a580c780c7770f2b8af807662d5f5424e5",
-        "9e8c4686b3d7b0addfa7dffc651034cd0547680a4cb7f2384994036b89c4474c",
-        "36ed5ed325a14d40910aa64da873c6cbe9b8f536de80ecb1f89d061edf3f5a80"
+        "9bedc378eee7ce25080eb360aa7783979dd11b2b1b4962abf97e2ef22ce054bd",
+        "70c7260b1b5921832d4e529012f7c442b1a36064b06314674c8f48a0d906605b",
+        "3e4a1171fc8b5275bc9ece57f1b4bb504eefe474b2eff9e1dd5b05460ae992ca"
       ]
     },
     "affaan-m/ECC": {
