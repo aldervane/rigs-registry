@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-08T18:23:37.083Z",
+  "generatedAt": "2026-12-09T11:19:59.259Z",
   "marketplace": "rigs",
   "registryRepo": "redyasar10-web/rigs-registry",
   "topic": "claude-rig",
@@ -11,8 +11,8 @@
       "name": "marketingskills",
       "tier": "A",
       "listable": true,
-      "publishSha": "b985a4d730746020a35e0cc5b40b41ce09b296d4",
-      "headSha": "b985a4d730746020a35e0cc5b40b41ce09b296d4",
+      "publishSha": "911ac974ec2f6891e99622f6fa4b5233fde86878",
+      "headSha": "911ac974ec2f6891e99622f6fa4b5233fde86878",
       "servingStale": false,
       "health": "ok",
       "description": "Marketing skills for AI agents — conversion optimization, copywriting, SEO, paid ads, ad creative, and growth",
@@ -300,14 +300,14 @@
           "description": "When the user wants to create video with AI tools or code, or asks which approach to use (screen recording, AI avatar, generated, or templated) or how to make videos repeatably: product demos, AI generation (Veo, Sora, HeyGen), programmatic video with Remotion. For what to post, see social. For video ads, see ad-creative."
         }
       ],
-      "stars": 65187,
-      "pushedAt": "2026-12-06T21:58:19Z",
+      "stars": 65327,
+      "pushedAt": "2026-12-09T07:50:41Z",
       "createdAt": "2026-01-15T19:45:23Z",
       "license": "MIT",
       "isFork": false,
       "isDerivative": false,
       "stale": false,
-      "score": 0.884
+      "score": 0.885
     },
     {
       "slug": "everything-claude-code",
@@ -2958,7 +2958,7 @@
           "description": "Convene a four-voice council for ambiguous decisions, tradeoffs, and go/no-go calls. Use when multiple valid paths exist and you need structured disagreement before choosing."
         }
       ],
-      "stars": 319326,
+      "stars": 319845,
       "pushedAt": "2026-12-07T20:54:38Z",
       "createdAt": "2026-01-18T00:51:51Z",
       "license": "MIT",
@@ -3735,8 +3735,8 @@
       "name": "agentforce-adlc",
       "tier": "A",
       "listable": true,
-      "publishSha": "09bf1539d41f9ff355ba3eb5d05d4a75813423bb",
-      "headSha": "09bf1539d41f9ff355ba3eb5d05d4a75813423bb",
+      "publishSha": "d48178f06f56c5cf2e7d4dfbc42a2975b33e8a60",
+      "headSha": "d48178f06f56c5cf2e7d4dfbc42a2975b33e8a60",
       "servingStale": false,
       "health": "ok",
       "description": "Agentforce Agent Development Life Cycle — author, discover, scaffold, deploy, test, secure, and optimize .agent files",
@@ -3782,12 +3782,12 @@
         {
           "kind": "skill",
           "name": "agentforce-generate",
-          "description": "Build, modify, audit, repair, optimize, debug, and deploy agents with Agentforce Agent Script. TRIGGER when: user creates, reviews, or changes .agent files or aiAuthoringBundle metadata; asks to fix AgentScript, audit an existing agent, run an AgentScript health check, common-pitfall review, or baseline-versus-candidate repair loop; changes a response, action, subagent, route, state flow, or Agent Spec; previews, debugs, deploys, publishes, or tests agents; uses sf agent generate/preview/publish/test; or manages Agentforce MCP servers, tools, assets, or authentication. DO NOT TRIGGER when: Apex, Flow, Prompt Template, Experience Cloud, or general Salesforce CLI work is unrelated to Agent Script; or the primary input is a production session or trace ID rather than an agent artifact."
+          "description": "Author, review, audit, repair, optimize, debug, and deploy Agentforce Agent Script (.agent) source and AiAuthoringBundle metadata. TRIGGER for source-code reviews and health checks, including read-only audits with no requested edits; changes to actions, subagents, routing, state, source model configuration (including HyperClassifier), grounding, responses, or Agent Specs; GenAiPlannerBundle-to-Agent-Script migrations; draft validation/preview; and Agentforce MCP setup. Keep source review in this skill even when the user asks only for findings. Use agentforce-observe for production session/trace analysis, agentforce-test for test-spec authoring and batch evaluation, and agentforce-bot-upgrade for Einstein Bot (BotDefinition/BotVersion) migration. Apex, Flow, Prompt Template, Experience Cloud, and general Salesforce CLI work belong here only when they support the Agent Script task."
         },
         {
           "kind": "skill",
           "name": "agentforce-observe",
-          "description": "Analyze production Agentforce agent behavior using session traces and Data Cloud, and manage Agent Health Monitoring (AHM) alerts. TRIGGER when: user queries STDM session data or Data Cloud trace records; investigates production agent failures, regressions, or performance issues; asks about session traces, conversation logs, or agent metrics; wants to reproduce a reported production issue in preview; runs findSessions or trace analysis queries; creates, lists, updates, or deletes an AHM data alert on an agent metric (escalation rate, deflection, etc.); asks why an alert is not firing or wants to check whether alerts have fired (notification counts, or the per-alert Incidents view). DO NOT TRIGGER when: user creates, modifies, or debugs .agent files during development (use agentforce-generate); writes or runs test specs (use agentforce-test); uses sf agent preview for local development iteration; deploys or publishes agents."
+          "description": "Analyze production Agentforce agent behavior using the Agentforce Analytics Foundations semantic model, session traces, and manage Agent Health Monitoring (AHM) alerts. TRIGGER when: user queries agent session data via the semantic model (SDM), STDM, or Data Cloud trace records; investigates production agent failures, regressions, or performance issues; asks about session traces, conversation logs, or agent metrics; wants to reproduce a reported production issue in preview; runs findSessions or trace analysis queries; creates, lists, updates, or deletes an AHM data alert on an agent metric (escalation rate, deflection, etc.); asks why an alert is not firing or wants to check whether alerts have fired (notification counts, or the per-alert Incidents view). DO NOT TRIGGER when: user creates, modifies, or debugs .agent files during development (use agentforce-generate); writes or runs test specs (use agentforce-test); uses sf agent preview for local development iteration; deploys or publishes agents."
         },
         {
           "kind": "skill",
@@ -3800,7 +3800,7 @@
         }
       ],
       "stars": 125,
-      "pushedAt": "2026-12-08T06:45:18Z",
+      "pushedAt": "2026-12-08T20:06:56Z",
       "createdAt": "2026-04-10T17:11:28Z",
       "license": "NOASSERTION",
       "isFork": false,
@@ -3853,7 +3853,7 @@
       "isFork": false,
       "isDerivative": false,
       "stale": false,
-      "score": 0.588
+      "score": 0.587
     },
     {
       "slug": "aikido-claude-plugin",
@@ -3914,7 +3914,7 @@
       "isFork": false,
       "isDerivative": false,
       "stale": false,
-      "score": 0.578
+      "score": 0.577
     }
   ]
 }
