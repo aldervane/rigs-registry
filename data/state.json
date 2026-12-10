@@ -5,11 +5,11 @@
     "coreyhaines31/marketingskills": {
       "health": "ok",
       "consecutiveFailures": 0,
-      "lastGoodSha": "911ac974ec2f6891e99622f6fa4b5233fde86878",
-      "lastGoodAt": "2026-12-09T11:19:59.259Z",
-      "lastSeenPush": "2026-12-09T07:50:41Z",
+      "lastGoodSha": "e3c5fbbd53ff1d45fd9e868025a78f23064383e3",
+      "lastGoodAt": "2026-12-10T02:59:36.679Z",
+      "lastSeenPush": "2026-12-09T23:43:30Z",
       "firstIndexedAt": "2026-07-26T23:33:45.359Z",
-      "lastCheckedAt": "2026-12-09T11:19:59.259Z",
+      "lastCheckedAt": "2026-12-10T02:59:36.679Z",
       "goneAt": null,
       "componentHashes": [
         "c866c7d4b25507b6ddff4c92bb6e4d1fb7126febad9c8ba21fc9e30e363453d1",

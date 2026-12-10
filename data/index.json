@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-09T11:19:59.259Z",
+  "generatedAt": "2026-12-10T02:59:36.679Z",
   "marketplace": "rigs",
   "registryRepo": "redyasar10-web/rigs-registry",
   "topic": "claude-rig",
@@ -11,8 +11,8 @@
       "name": "marketingskills",
       "tier": "A",
       "listable": true,
-      "publishSha": "911ac974ec2f6891e99622f6fa4b5233fde86878",
-      "headSha": "911ac974ec2f6891e99622f6fa4b5233fde86878",
+      "publishSha": "e3c5fbbd53ff1d45fd9e868025a78f23064383e3",
+      "headSha": "e3c5fbbd53ff1d45fd9e868025a78f23064383e3",
       "servingStale": false,
       "health": "ok",
       "description": "Marketing skills for AI agents — conversion optimization, copywriting, SEO, paid ads, ad creative, and growth",
@@ -300,8 +300,8 @@
           "description": "When the user wants to create video with AI tools or code, or asks which approach to use (screen recording, AI avatar, generated, or templated) or how to make videos repeatably: product demos, AI generation (Veo, Sora, HeyGen), programmatic video with Remotion. For what to post, see social. For video ads, see ad-creative."
         }
       ],
-      "stars": 65327,
-      "pushedAt": "2026-12-09T07:50:41Z",
+      "stars": 65458,
+      "pushedAt": "2026-12-09T23:43:30Z",
       "createdAt": "2026-01-15T19:45:23Z",
       "license": "MIT",
       "isFork": false,
@@ -2958,14 +2958,14 @@
           "description": "Convene a four-voice council for ambiguous decisions, tradeoffs, and go/no-go calls. Use when multiple valid paths exist and you need structured disagreement before choosing."
         }
       ],
-      "stars": 319845,
+      "stars": 320313,
       "pushedAt": "2026-12-07T20:54:38Z",
       "createdAt": "2026-01-18T00:51:51Z",
       "license": "MIT",
       "isFork": false,
       "isDerivative": false,
       "stale": false,
-      "score": 0.844
+      "score": 0.843
     },
     {
       "slug": "ai-plugins",
@@ -3672,7 +3672,7 @@
       "isFork": false,
       "isDerivative": false,
       "stale": false,
-      "score": 0.724
+      "score": 0.723
     },
     {
       "slug": "alloydb",
