@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-10T02:59:36.679Z",
+  "generatedAt": "2026-12-10T22:41:17.666Z",
   "marketplace": "rigs",
   "registryRepo": "redyasar10-web/rigs-registry",
   "topic": "claude-rig",
@@ -300,14 +300,14 @@
           "description": "When the user wants to create video with AI tools or code, or asks which approach to use (screen recording, AI avatar, generated, or templated) or how to make videos repeatably: product demos, AI generation (Veo, Sora, HeyGen), programmatic video with Remotion. For what to post, see social. For video ads, see ad-creative."
         }
       ],
-      "stars": 65458,
+      "stars": 65638,
       "pushedAt": "2026-12-09T23:43:30Z",
       "createdAt": "2026-01-15T19:45:23Z",
       "license": "MIT",
       "isFork": false,
       "isDerivative": false,
       "stale": false,
-      "score": 0.885
+      "score": 0.884
     },
     {
       "slug": "everything-claude-code",
@@ -2958,14 +2958,14 @@
           "description": "Convene a four-voice council for ambiguous decisions, tradeoffs, and go/no-go calls. Use when multiple valid paths exist and you need structured disagreement before choosing."
         }
       ],
-      "stars": 320313,
-      "pushedAt": "2026-12-07T20:54:38Z",
+      "stars": 320858,
+      "pushedAt": "2026-12-10T04:25:46Z",
       "createdAt": "2026-01-18T00:51:51Z",
       "license": "MIT",
       "isFork": false,
       "isDerivative": false,
       "stale": false,
-      "score": 0.843
+      "score": 0.844
     },
     {
       "slug": "ai-plugins",
@@ -3603,7 +3603,7 @@
       "isFork": false,
       "isDerivative": false,
       "stale": false,
-      "score": 0.727
+      "score": 0.726
     },
     {
       "slug": "apollo-mcp-plugin",
@@ -3726,7 +3726,7 @@
       "isFork": false,
       "isDerivative": false,
       "stale": false,
-      "score": 0.703
+      "score": 0.702
     },
     {
       "slug": "agentforce-adlc",
@@ -3806,7 +3806,7 @@
       "isFork": false,
       "isDerivative": false,
       "stale": false,
-      "score": 0.683
+      "score": 0.682
     },
     {
       "slug": "alloydb-omni",
