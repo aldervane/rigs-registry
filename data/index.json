@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-10T22:41:17.666Z",
+  "generatedAt": "2026-12-11T15:03:52.742Z",
   "marketplace": "rigs",
   "registryRepo": "redyasar10-web/rigs-registry",
   "topic": "claude-rig",
@@ -11,8 +11,8 @@
       "name": "marketingskills",
       "tier": "A",
       "listable": true,
-      "publishSha": "e3c5fbbd53ff1d45fd9e868025a78f23064383e3",
-      "headSha": "e3c5fbbd53ff1d45fd9e868025a78f23064383e3",
+      "publishSha": "0e8a5183e8c9837db26a5645cdb536912c548ceb",
+      "headSha": "0e8a5183e8c9837db26a5645cdb536912c548ceb",
       "servingStale": false,
       "health": "ok",
       "description": "Marketing skills for AI agents — conversion optimization, copywriting, SEO, paid ads, ad creative, and growth",
@@ -62,7 +62,7 @@
         {
           "kind": "skill",
           "name": "aso",
-          "description": "When the user wants to audit or optimize an App Store or Google Play listing, or asks which title, keywords, or screenshots to pick or why downloads are low: subtitle, description, ratings, and comparing listings with competitors."
+          "description": "When the user wants to audit or optimize an App Store or Google Play listing, or asks which title, keywords, or screenshots to pick or why downloads are low: subtitle, description, ratings, and comparing listings with competitors. For app ad creative, see ad-creative. For web pages that drive installs, see cro."
         },
         {
           "kind": "skill",
@@ -300,14 +300,14 @@
           "description": "When the user wants to create video with AI tools or code, or asks which approach to use (screen recording, AI avatar, generated, or templated) or how to make videos repeatably: product demos, AI generation (Veo, Sora, HeyGen), programmatic video with Remotion. For what to post, see social. For video ads, see ad-creative."
         }
       ],
-      "stars": 65638,
-      "pushedAt": "2026-12-09T23:43:30Z",
+      "stars": 65753,
+      "pushedAt": "2026-12-11T04:09:59Z",
       "createdAt": "2026-01-15T19:45:23Z",
       "license": "MIT",
       "isFork": false,
       "isDerivative": false,
       "stale": false,
-      "score": 0.884
+      "score": 0.885
     },
     {
       "slug": "everything-claude-code",
@@ -2958,7 +2958,7 @@
           "description": "Convene a four-voice council for ambiguous decisions, tradeoffs, and go/no-go calls. Use when multiple valid paths exist and you need structured disagreement before choosing."
         }
       ],
-      "stars": 320858,
+      "stars": 321175,
       "pushedAt": "2026-12-10T04:25:46Z",
       "createdAt": "2026-01-18T00:51:51Z",
       "license": "MIT",
