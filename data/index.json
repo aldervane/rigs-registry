@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-11T15:03:52.742Z",
+  "generatedAt": "2026-12-12T09:33:07.589Z",
   "marketplace": "rigs",
   "registryRepo": "redyasar10-web/rigs-registry",
   "topic": "claude-rig",
@@ -11,8 +11,8 @@
       "name": "marketingskills",
       "tier": "A",
       "listable": true,
-      "publishSha": "0e8a5183e8c9837db26a5645cdb536912c548ceb",
-      "headSha": "0e8a5183e8c9837db26a5645cdb536912c548ceb",
+      "publishSha": "64d38bd2457a813a7c8db1f2f7d0a0cd87bdecb1",
+      "headSha": "64d38bd2457a813a7c8db1f2f7d0a0cd87bdecb1",
       "servingStale": false,
       "health": "ok",
       "description": "Marketing skills for AI agents — conversion optimization, copywriting, SEO, paid ads, ad creative, and growth",
@@ -300,8 +300,8 @@
           "description": "When the user wants to create video with AI tools or code, or asks which approach to use (screen recording, AI avatar, generated, or templated) or how to make videos repeatably: product demos, AI generation (Veo, Sora, HeyGen), programmatic video with Remotion. For what to post, see social. For video ads, see ad-creative."
         }
       ],
-      "stars": 65753,
-      "pushedAt": "2026-12-11T04:09:59Z",
+      "stars": 65868,
+      "pushedAt": "2026-12-11T18:26:58Z",
       "createdAt": "2026-01-15T19:45:23Z",
       "license": "MIT",
       "isFork": false,
@@ -2958,7 +2958,7 @@
           "description": "Convene a four-voice council for ambiguous decisions, tradeoffs, and go/no-go calls. Use when multiple valid paths exist and you need structured disagreement before choosing."
         }
       ],
-      "stars": 321175,
+      "stars": 321511,
       "pushedAt": "2026-12-10T04:25:46Z",
       "createdAt": "2026-01-18T00:51:51Z",
       "license": "MIT",
@@ -3672,7 +3672,7 @@
       "isFork": false,
       "isDerivative": false,
       "stale": false,
-      "score": 0.723
+      "score": 0.722
     },
     {
       "slug": "alloydb",
@@ -3853,7 +3853,7 @@
       "isFork": false,
       "isDerivative": false,
       "stale": false,
-      "score": 0.587
+      "score": 0.586
     },
     {
       "slug": "aikido-claude-plugin",
@@ -3914,7 +3914,7 @@
       "isFork": false,
       "isDerivative": false,
       "stale": false,
-      "score": 0.577
+      "score": 0.576
     }
   ]
 }
