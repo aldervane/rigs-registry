@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-15T13:55:25.776Z",
+  "generatedAt": "2026-12-16T08:32:41.948Z",
   "marketplace": "rigs",
   "registryRepo": "redyasar10-web/rigs-registry",
   "topic": "claude-rig",
@@ -300,14 +300,14 @@
           "description": "When the user wants to create video with AI tools or code, or asks which approach to use (screen recording, AI avatar, generated, or templated) or how to make videos repeatably: product demos, AI generation (Veo, Sora, HeyGen), programmatic video with Remotion. For what to post, see social. For video ads, see ad-creative."
         }
       ],
-      "stars": 66459,
-      "pushedAt": "2026-12-14T19:10:48Z",
+      "stars": 66617,
+      "pushedAt": "2026-12-16T00:16:16Z",
       "createdAt": "2026-01-15T19:45:23Z",
       "license": "MIT",
       "isFork": false,
       "isDerivative": false,
       "stale": false,
-      "score": 0.885
+      "score": 0.886
     },
     {
       "slug": "everything-claude-code",
@@ -316,8 +316,8 @@
       "name": "ECC",
       "tier": "A",
       "listable": true,
-      "publishSha": "98f77d1ca4f7c0a4bbfa6272f980d4cedf9804c5",
-      "headSha": "98f77d1ca4f7c0a4bbfa6272f980d4cedf9804c5",
+      "publishSha": "bf100d562a6643406a67a0ec3c63a6b68058112f",
+      "headSha": "bf100d562a6643406a67a0ec3c63a6b68058112f",
       "servingStale": false,
       "health": "ok",
       "description": "Harness-native ECC plugin for engineering teams - 72 agents, 328 skills, 99 legacy command shims, reusable hooks, rules, MCP conventions, and operator workflows for Claude Code plus adjacent agent harnesses",
@@ -2958,8 +2958,8 @@
           "description": "Convene a four-voice council for ambiguous decisions, tradeoffs, and go/no-go calls. Use when multiple valid paths exist and you need structured disagreement before choosing."
         }
       ],
-      "stars": 323196,
-      "pushedAt": "2026-12-15T13:35:58Z",
+      "stars": 323675,
+      "pushedAt": "2026-12-16T02:51:03Z",
       "createdAt": "2026-01-18T00:51:51Z",
       "license": "MIT",
       "isFork": false,
