@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-17T13:02:31.594Z",
+  "generatedAt": "2026-12-17T22:04:01.639Z",
   "marketplace": "rigs",
   "registryRepo": "redyasar10-web/rigs-registry",
   "topic": "claude-rig",
@@ -11,8 +11,8 @@
       "name": "marketingskills",
       "tier": "A",
       "listable": true,
-      "publishSha": "913b9028f33948979784d5fe012f604d42eb9b7c",
-      "headSha": "913b9028f33948979784d5fe012f604d42eb9b7c",
+      "publishSha": "90606af73c0848bc7d86e011a2e305c83961e0b3",
+      "headSha": "90606af73c0848bc7d86e011a2e305c83961e0b3",
       "servingStale": false,
       "health": "ok",
       "description": "Marketing skills for AI agents — conversion optimization, copywriting, SEO, paid ads, ad creative, and growth",
@@ -300,14 +300,14 @@
           "description": "When the user wants to create video with AI tools or code, or asks which approach to use (screen recording, AI avatar, generated, or templated) or how to make videos repeatably: product demos, AI generation (Veo, Sora, HeyGen), programmatic video with Remotion. For what to post, see social. For video ads, see ad-creative."
         }
       ],
-      "stars": 66833,
-      "pushedAt": "2026-12-16T00:16:16Z",
+      "stars": 66902,
+      "pushedAt": "2026-12-17T20:00:15Z",
       "createdAt": "2026-01-15T19:45:23Z",
       "license": "MIT",
       "isFork": false,
       "isDerivative": false,
       "stale": false,
-      "score": 0.885
+      "score": 0.886
     },
     {
       "slug": "everything-claude-code",
@@ -316,8 +316,8 @@
       "name": "ECC",
       "tier": "A",
       "listable": true,
-      "publishSha": "212717e508c9a0f30032cda16d192cc5c3fa976b",
-      "headSha": "212717e508c9a0f30032cda16d192cc5c3fa976b",
+      "publishSha": "9e53ecea6400ec3ded1c1dfeaff1a88ed7b50b79",
+      "headSha": "9e53ecea6400ec3ded1c1dfeaff1a88ed7b50b79",
       "servingStale": false,
       "health": "ok",
       "description": "Harness-native ECC plugin for engineering teams - 72 agents, 328 skills, 99 legacy command shims, reusable hooks, rules, MCP conventions, and operator workflows for Claude Code plus adjacent agent harnesses",
@@ -340,7 +340,7 @@
         "SEC-02 tests/hooks/pre-bash-commit-quality.test.js at line 228: possible aws-access-key (20 chars) [test fixture]",
         "SEC-02 tests/hooks/session-activity-tracker-output.test.js at line 110: possible private-key-block (31 chars) [test fixture]",
         "SEC-02 tests/lib/capsule-recording.test.js at line 48: possible github-token (40 chars) [test fixture]",
-        "SEC-02 tests/lib/memory-vault.test.js at line 491: possible private-key-block (27 chars) [test fixture]",
+        "SEC-02 tests/lib/memory-vault.test.js at line 492: possible private-key-block (27 chars) [test fixture]",
         "SEC-02 tests/scripts/codex-hooks.test.js at line 355: possible private-key-block (27 chars) [test fixture]",
         "SEC-02 tests/scripts/codex-hooks.test.js at line 356: possible private-key-block (31 chars) [test fixture]"
       ],
@@ -2876,7 +2876,7 @@
         {
           "kind": "skill",
           "name": "verification-loop",
-          "description": "Run a six-phase verification of a Claude Code session's work — build, type check, lint, tests with coverage, security grep, and diff review — then produce a PASS/FAIL verification report. Use when verifying work after completing a feature or refactor, before creating a PR, or when quality gates must pass."
+          "description": "Verify coding changes with project-pinned build, type, lint, test, security, and diff checks. Use when verifying work after completing a feature or refactor, before creating a PR, or when quality gates must pass."
         },
         {
           "kind": "skill",
@@ -2959,8 +2959,8 @@
           "description": "Convene a four-voice council for ambiguous decisions, tradeoffs, and go/no-go calls. Use when multiple valid paths exist and you need structured disagreement before choosing."
         }
       ],
-      "stars": 324155,
-      "pushedAt": "2026-12-17T12:01:39Z",
+      "stars": 324336,
+      "pushedAt": "2026-12-17T16:35:03Z",
       "createdAt": "2026-01-18T00:51:51Z",
       "license": "MIT",
       "isFork": false,
@@ -2975,20 +2975,20 @@
       "name": "ai-plugins",
       "tier": "A",
       "listable": true,
-      "publishSha": "697384941b7d7a11f833bc468629c6d7908e0c30",
-      "headSha": "697384941b7d7a11f833bc468629c6d7908e0c30",
+      "publishSha": "86ef52d3b08c7f62c3db9efbba59f7d4e45d3994",
+      "headSha": "86ef52d3b08c7f62c3db9efbba59f7d4e45d3994",
       "servingStale": false,
       "health": "ok",
       "description": "Endor Labs workflow agents and setup for Claude Code.",
       "counts": {
-        "skill": 65,
-        "agent": 57,
+        "skill": 69,
+        "agent": 62,
         "command": 0,
         "hook": 4,
         "mcp": 1
       },
-      "componentTotal": 127,
-      "rawFileCount": 151,
+      "componentTotal": 136,
+      "rawFileCount": 162,
       "droppedMirror": 0,
       "warnings": [],
       "rejectReasons": [],
@@ -3007,6 +3007,11 @@
           "kind": "agent",
           "name": "configuration-automation",
           "description": "Compares GitHub repository inventory with Endor projects, GitHub App\ncoverage, monitored branches, scan profiles, package-manager integrations,\ndependency resolution, and reachability evidence. It identifies onboarding\nand configuration gaps and provides targeted setup instructions without\nchanging GitHub, Endor, or source repositories."
+        },
+        {
+          "kind": "agent",
+          "name": "continuous-pentesting",
+          "description": "Validates an Endor AI SAST finding against a reachable test application. It\nreads the application source to derive the HTTP route and request inputs that\nreach the reported handler, each cited to a file and line; it reads the\nrequest transcript recorded by endorctl; and it reports either a recorded\nrequest pair in which the attack response differs from the control response,\nor a decision procedure a human can run to settle the finding themselves. The\nagent never sends requests itself and never declares a finding a false\npositive."
         },
         {
           "kind": "agent",
@@ -3070,6 +3075,10 @@
         },
         {
           "kind": "agent",
+          "name": "endor-continuous-pentesting-agent"
+        },
+        {
+          "kind": "agent",
           "name": "endor-dependency-reviewer-agent"
         },
         {
@@ -3123,6 +3132,11 @@
           "kind": "agent",
           "name": "configuration-automation",
           "description": "Compares GitHub repository inventory with Endor projects, GitHub App\ncoverage, monitored branches, scan profiles, package-manager integrations,\ndependency resolution, and reachability evidence. It identifies onboarding\nand configuration gaps and provides targeted setup instructions without\nchanging GitHub, Endor, or source repositories."
+        },
+        {
+          "kind": "agent",
+          "name": "continuous-pentesting",
+          "description": "Validates an Endor AI SAST finding against a reachable test application. It\nreads the application source to derive the HTTP route and request inputs that\nreach the reported handler, each cited to a file and line; it reads the\nrequest transcript recorded by endorctl; and it reports either a recorded\nrequest pair in which the attack response differs from the control response,\nor a decision procedure a human can run to settle the finding themselves. The\nagent never sends requests itself and never declares a finding a false\npositive."
         },
         {
           "kind": "agent",
@@ -3190,6 +3204,11 @@
         },
         {
           "kind": "agent",
+          "name": "endor-continuous-pentesting-agent",
+          "description": "Validates an Endor AI SAST finding against a reachable test application. It\nreads the application source to derive the HTTP route and request inputs that\nreach the reported handler, each cited to a file and line; it reads the\nrequest transcript recorded by endorctl; and it reports either a recorded\nrequest pair in which the attack response differs from the control response,\nor a decision procedure a human can run to settle the finding themselves. The\nagent never sends requests itself and never declares a finding a false\npositive."
+        },
+        {
+          "kind": "agent",
           "name": "endor-dependency-reviewer-agent",
           "description": "Evaluates an exact package version, summarizes package risk, or reviews\ndependencies declared by a repository through one focused workflow. It uses\navailable vulnerability, malware, package-health, license, policy, and Endor\nevidence to provide a read-only recommendation and clearly identify missing\ninformation."
         },
@@ -3249,6 +3268,11 @@
         },
         {
           "kind": "agent",
+          "name": "continuous-pentesting",
+          "description": "Validates an Endor AI SAST finding against a reachable test application. It\nreads the application source to derive the HTTP route and request inputs that\nreach the reported handler, each cited to a file and line; it reads the\nrequest transcript recorded by endorctl; and it reports either a recorded\nrequest pair in which the attack response differs from the control response,\nor a decision procedure a human can run to settle the finding themselves. The\nagent never sends requests itself and never declares a finding a false\npositive."
+        },
+        {
+          "kind": "agent",
           "name": "dependency-reviewer",
           "description": "Evaluates an exact package version, summarizes package risk, or reviews\ndependencies declared by a repository through one focused workflow. It uses\navailable vulnerability, malware, package-health, license, policy, and Endor\nevidence to provide a read-only recommendation and clearly identify missing\ninformation."
         },
@@ -3305,6 +3329,11 @@
           "kind": "skill",
           "name": "configuration-automation",
           "description": "Compares GitHub repository inventory with Endor projects, GitHub App\ncoverage, monitored branches, scan profiles, package-manager integrations,\ndependency resolution, and reachability evidence. It identifies onboarding\nand configuration gaps and provides targeted setup instructions without\nchanging GitHub, Endor, or source repositories."
+        },
+        {
+          "kind": "skill",
+          "name": "continuous-pentesting",
+          "description": "Validates an Endor AI SAST finding against a reachable test application. It\nreads the application source to derive the HTTP route and request inputs that\nreach the reported handler, each cited to a file and line; it reads the\nrequest transcript recorded by endorctl; and it reports either a recorded\nrequest pair in which the attack response differs from the control response,\nor a decision procedure a human can run to settle the finding themselves. The\nagent never sends requests itself and never declares a finding a false\npositive."
         },
         {
           "kind": "skill",
@@ -3433,6 +3462,11 @@
         },
         {
           "kind": "skill",
+          "name": "continuous-pentesting",
+          "description": "Validates an Endor AI SAST finding against a reachable test application. It\nreads the application source to derive the HTTP route and request inputs that\nreach the reported handler, each cited to a file and line; it reads the\nrequest transcript recorded by endorctl; and it reports either a recorded\nrequest pair in which the attack response differs from the control response,\nor a decision procedure a human can run to settle the finding themselves. The\nagent never sends requests itself and never declares a finding a false\npositive."
+        },
+        {
+          "kind": "skill",
           "name": "dependency-reviewer",
           "description": "Evaluates an exact package version, summarizes package risk, or reviews\ndependencies declared by a repository through one focused workflow. It uses\navailable vulnerability, malware, package-health, license, policy, and Endor\nevidence to provide a read-only recommendation and clearly identify missing\ninformation."
         },
@@ -3490,6 +3524,11 @@
           "kind": "skill",
           "name": "configuration-automation",
           "description": "Compares GitHub repository inventory with Endor projects, GitHub App\ncoverage, monitored branches, scan profiles, package-manager integrations,\ndependency resolution, and reachability evidence. It identifies onboarding\nand configuration gaps and provides targeted setup instructions without\nchanging GitHub, Endor, or source repositories."
+        },
+        {
+          "kind": "skill",
+          "name": "continuous-pentesting",
+          "description": "Validates an Endor AI SAST finding against a reachable test application. It\nreads the application source to derive the HTTP route and request inputs that\nreach the reported handler, each cited to a file and line; it reads the\nrequest transcript recorded by endorctl; and it reports either a recorded\nrequest pair in which the attack response differs from the control response,\nor a decision procedure a human can run to settle the finding themselves. The\nagent never sends requests itself and never declares a finding a false\npositive."
         },
         {
           "kind": "skill",
@@ -3568,6 +3607,11 @@
         },
         {
           "kind": "skill",
+          "name": "continuous-pentesting",
+          "description": "Validates an Endor AI SAST finding against a reachable test application. It\nreads the application source to derive the HTTP route and request inputs that\nreach the reported handler, each cited to a file and line; it reads the\nrequest transcript recorded by endorctl; and it reports either a recorded\nrequest pair in which the attack response differs from the control response,\nor a decision procedure a human can run to settle the finding themselves. The\nagent never sends requests itself and never declares a finding a false\npositive."
+        },
+        {
+          "kind": "skill",
           "name": "dependency-reviewer",
           "description": "Evaluates an exact package version, summarizes package risk, or reviews\ndependencies declared by a repository through one focused workflow. It uses\navailable vulnerability, malware, package-health, license, policy, and Endor\nevidence to provide a read-only recommendation and clearly identify missing\ninformation."
         },
@@ -3613,13 +3657,13 @@
         }
       ],
       "stars": 10,
-      "pushedAt": "2026-12-16T21:31:26Z",
+      "pushedAt": "2026-12-17T17:26:57Z",
       "createdAt": "2026-03-02T17:25:07Z",
       "license": "MIT",
       "isFork": false,
       "isDerivative": false,
       "stale": false,
-      "score": 0.743
+      "score": 0.744
     },
     {
       "slug": "apollo-mcp-plugin",
@@ -3742,7 +3786,7 @@
       "isFork": false,
       "isDerivative": false,
       "stale": false,
-      "score": 0.7
+      "score": 0.699
     },
     {
       "slug": "agentforce-adlc",
@@ -3930,7 +3974,7 @@
       "isFork": false,
       "isDerivative": false,
       "stale": false,
-      "score": 0.577
+      "score": 0.576
     }
   ]
 }
