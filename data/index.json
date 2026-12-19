@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-18T21:58:32.844Z",
+  "generatedAt": "2026-12-19T05:10:45.103Z",
   "marketplace": "rigs",
   "registryRepo": "redyasar10-web/rigs-registry",
   "topic": "claude-rig",
@@ -300,14 +300,14 @@
           "description": "When the user wants to create video with AI tools or code, or asks which approach to use (screen recording, AI avatar, generated, or templated) or how to make videos repeatably: product demos, AI generation (Veo, Sora, HeyGen), programmatic video with Remotion. For what to post, see social. For video ads, see ad-creative."
         }
       ],
-      "stars": 67066,
+      "stars": 67115,
       "pushedAt": "2026-12-17T20:00:15Z",
       "createdAt": "2026-01-15T19:45:23Z",
       "license": "MIT",
       "isFork": false,
       "isDerivative": false,
       "stale": false,
-      "score": 0.886
+      "score": 0.885
     },
     {
       "slug": "everything-claude-code",
@@ -3329,7 +3329,7 @@
           "description": "Development conventions and patterns for ECC. JavaScript project with conventional commits."
         }
       ],
-      "stars": 324694,
+      "stars": 324766,
       "pushedAt": "2026-12-18T17:17:26Z",
       "createdAt": "2026-01-18T00:51:51Z",
       "license": "MIT",
@@ -4033,7 +4033,7 @@
       "isFork": false,
       "isDerivative": false,
       "stale": false,
-      "score": 0.744
+      "score": 0.743
     },
     {
       "slug": "apollo-mcp-plugin",
@@ -4150,7 +4150,7 @@
         }
       ],
       "stars": 25,
-      "pushedAt": "2026-12-18T08:07:44Z",
+      "pushedAt": "2026-12-19T00:57:19Z",
       "createdAt": "2025-09-12T15:32:54Z",
       "license": "Apache-2.0",
       "isFork": false,
@@ -4277,13 +4277,13 @@
         }
       ],
       "stars": 4,
-      "pushedAt": "2026-11-09T22:09:38Z",
+      "pushedAt": "2026-12-19T00:57:23Z",
       "createdAt": "2026-03-02T14:34:46Z",
       "license": "Apache-2.0",
       "isFork": false,
       "isDerivative": false,
       "stale": false,
-      "score": 0.584
+      "score": 0.605
     },
     {
       "slug": "aikido-claude-plugin",
