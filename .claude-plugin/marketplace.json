@@ -74,7 +74,7 @@
       "source": {
         "source": "url",
         "url": "https://github.com/GoogleCloudPlatform/alloydb-plugin.git",
-        "sha": "90f191027172282635f551ab84594177ee73a39e"
+        "sha": "8c4d2db5bed616f84a8efec6e2cfe0abeca15900"
       }
     },
     {
