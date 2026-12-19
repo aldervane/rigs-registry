@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-19T05:10:45.103Z",
+  "generatedAt": "2026-12-19T12:04:30.830Z",
   "marketplace": "rigs",
   "registryRepo": "redyasar10-web/rigs-registry",
   "topic": "claude-rig",
@@ -300,7 +300,7 @@
           "description": "When the user wants to create video with AI tools or code, or asks which approach to use (screen recording, AI avatar, generated, or templated) or how to make videos repeatably: product demos, AI generation (Veo, Sora, HeyGen), programmatic video with Remotion. For what to post, see social. For video ads, see ad-creative."
         }
       ],
-      "stars": 67115,
+      "stars": 67156,
       "pushedAt": "2026-12-17T20:00:15Z",
       "createdAt": "2026-01-15T19:45:23Z",
       "license": "MIT",
@@ -316,8 +316,8 @@
       "name": "ECC",
       "tier": "A",
       "listable": true,
-      "publishSha": "5c9d7b2f71b99dfc99c86f7a1cca25ac32156ff9",
-      "headSha": "5c9d7b2f71b99dfc99c86f7a1cca25ac32156ff9",
+      "publishSha": "794513ac4b188d2bca645a9e44e258c89c8ba92e",
+      "headSha": "794513ac4b188d2bca645a9e44e258c89c8ba92e",
       "servingStale": false,
       "health": "ok",
       "description": "Harness-native ECC plugin for engineering teams - 72 agents, 329 skills, 99 legacy command shims, reusable hooks, rules, MCP conventions, and operator workflows for Claude Code plus adjacent agent harnesses",
@@ -3329,8 +3329,8 @@
           "description": "Development conventions and patterns for ECC. JavaScript project with conventional commits."
         }
       ],
-      "stars": 324766,
-      "pushedAt": "2026-12-18T17:17:26Z",
+      "stars": 324882,
+      "pushedAt": "2026-12-19T10:14:38Z",
       "createdAt": "2026-01-18T00:51:51Z",
       "license": "MIT",
       "isFork": false,
@@ -4102,7 +4102,7 @@
       "isFork": false,
       "isDerivative": false,
       "stale": false,
-      "score": 0.72
+      "score": 0.719
     },
     {
       "slug": "alloydb",
