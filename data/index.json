@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-20T04:58:37.626Z",
+  "generatedAt": "2026-12-20T12:14:48.817Z",
   "marketplace": "rigs",
   "registryRepo": "redyasar10-web/rigs-registry",
   "topic": "claude-rig",
@@ -300,7 +300,7 @@
           "description": "When the user wants to create video with AI tools or code, or asks which approach to use (screen recording, AI avatar, generated, or templated) or how to make videos repeatably: product demos, AI generation (Veo, Sora, HeyGen), programmatic video with Remotion. For what to post, see social. For video ads, see ad-creative."
         }
       ],
-      "stars": 67291,
+      "stars": 67342,
       "pushedAt": "2026-12-17T20:00:15Z",
       "createdAt": "2026-01-15T19:45:23Z",
       "license": "MIT",
@@ -316,19 +316,19 @@
       "name": "ECC",
       "tier": "A",
       "listable": true,
-      "publishSha": "794513ac4b188d2bca645a9e44e258c89c8ba92e",
-      "headSha": "794513ac4b188d2bca645a9e44e258c89c8ba92e",
+      "publishSha": "0626b3df297b10e45e30ddb4e403cfa4a95ea505",
+      "headSha": "0626b3df297b10e45e30ddb4e403cfa4a95ea505",
       "servingStale": false,
       "health": "ok",
       "description": "Harness-native ECC plugin for engineering teams - 72 agents, 329 skills, 99 legacy command shims, reusable hooks, rules, MCP conventions, and operator workflows for Claude Code plus adjacent agent harnesses",
       "counts": {
-        "skill": 331,
+        "skill": 332,
         "agent": 149,
-        "command": 114,
+        "command": 115,
         "hook": 2,
         "mcp": 1
       },
-      "componentTotal": 597,
+      "componentTotal": 599,
       "rawFileCount": 2019,
       "droppedMirror": 1211,
       "warnings": [
@@ -336,13 +336,16 @@
         "SEC-02 tests/hooks/governance-capture.test.js at line 42: possible openai-project (28 chars) [test fixture]",
         "SEC-02 tests/hooks/governance-capture.test.js at line 48: possible private-key-block (31 chars) [test fixture]",
         "SEC-02 tests/hooks/governance-capture.test.js at line 54: possible github-token (40 chars) [test fixture]",
-        "SEC-02 tests/hooks/pre-bash-commit-quality.test.js at line 224: possible github-token (40 chars) [test fixture]",
-        "SEC-02 tests/hooks/pre-bash-commit-quality.test.js at line 228: possible aws-access-key (20 chars) [test fixture]",
+        "SEC-02 tests/hooks/pre-bash-commit-quality.test.js at line 229: possible github-token (40 chars) [test fixture]",
+        "SEC-02 tests/hooks/pre-bash-commit-quality.test.js at line 233: possible aws-access-key (20 chars) [test fixture]",
+        "SEC-02 tests/hooks/pre-bash-commit-quality.test.js at line 255: possible github-token (40 chars) [test fixture]",
+        "SEC-02 tests/hooks/session-activity-tracker-git-preview.test.js at line 265: possible private-key-block (27 chars) [test fixture]",
+        "SEC-02 tests/hooks/session-activity-tracker-git-preview.test.js at line 269: possible private-key-block (27 chars) [test fixture]",
         "SEC-02 tests/hooks/session-activity-tracker-output.test.js at line 110: possible private-key-block (31 chars) [test fixture]",
         "SEC-02 tests/lib/capsule-recording.test.js at line 48: possible github-token (40 chars) [test fixture]",
         "SEC-02 tests/lib/memory-vault.test.js at line 492: possible private-key-block (27 chars) [test fixture]",
-        "SEC-02 tests/scripts/codex-hooks.test.js at line 355: possible private-key-block (27 chars) [test fixture]",
-        "SEC-02 tests/scripts/codex-hooks.test.js at line 356: possible private-key-block (31 chars) [test fixture]"
+        "SEC-02 tests/scripts/codex-hooks.test.js at line 366: possible private-key-block (27 chars) [test fixture]",
+        "SEC-02 tests/scripts/codex-hooks.test.js at line 367: possible private-key-block (31 chars) [test fixture]"
       ],
       "rejectReasons": [],
       "components": [
@@ -2934,6 +2937,11 @@
           "description": "Test Yoruba (yo) and English bilingual interfaces for tone marks, underdots, Unicode normalization, translation fallback, and accessibility."
         },
         {
+          "kind": "command",
+          "name": "plan-prd",
+          "description": "Generate a lean, problem-first PRD and hand off to /plan for implementation planning."
+        },
+        {
           "kind": "agent",
           "name": "a11y-architect",
           "description": "Accessibility Architect specializing in WCAG 2.2 compliance for Web and Native platforms. Use PROACTIVELY when designing UI components, establishing design systems, or auditing code for inclusive user experiences."
@@ -3325,12 +3333,17 @@
         },
         {
           "kind": "skill",
+          "name": "mcp-server-patterns",
+          "description": "Build MCP servers with Node/TypeScript SDK — tools, resources, prompts, Zod validation, stdio vs Streamable HTTP. Use Context7 or official MCP docs for latest API. Use when building or debugging an MCP server — tools, resources, prompts, validation, or transport choice."
+        },
+        {
+          "kind": "skill",
           "name": "ecc-conventions",
           "description": "Development conventions and patterns for ECC. JavaScript project with conventional commits."
         }
       ],
-      "stars": 325238,
-      "pushedAt": "2026-12-19T10:14:38Z",
+      "stars": 325434,
+      "pushedAt": "2026-12-20T12:14:30Z",
       "createdAt": "2026-01-18T00:51:51Z",
       "license": "MIT",
       "isFork": false,
