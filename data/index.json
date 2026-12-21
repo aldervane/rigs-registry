@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-21T05:39:08.187Z",
+  "generatedAt": "2026-12-21T15:17:55.335Z",
   "marketplace": "rigs",
   "registryRepo": "redyasar10-web/rigs-registry",
   "topic": "claude-rig",
@@ -300,14 +300,14 @@
           "description": "When the user wants to create video with AI tools or code, or asks which approach to use (screen recording, AI avatar, generated, or templated) or how to make videos repeatably: product demos, AI generation (Veo, Sora, HeyGen), programmatic video with Remotion. For what to post, see social. For video ads, see ad-creative."
         }
       ],
-      "stars": 67481,
+      "stars": 67555,
       "pushedAt": "2026-12-17T20:00:15Z",
       "createdAt": "2026-01-15T19:45:23Z",
       "license": "MIT",
       "isFork": false,
       "isDerivative": false,
       "stale": false,
-      "score": 0.885
+      "score": 0.884
     },
     {
       "slug": "everything-claude-code",
@@ -316,8 +316,8 @@
       "name": "ECC",
       "tier": "A",
       "listable": true,
-      "publishSha": "58749dcbb288910eafe63fe521fe4180beb05596",
-      "headSha": "58749dcbb288910eafe63fe521fe4180beb05596",
+      "publishSha": "08f738b77c34b0d0bd652a035cf755607b7479db",
+      "headSha": "08f738b77c34b0d0bd652a035cf755607b7479db",
       "servingStale": false,
       "health": "ok",
       "description": "Harness-native ECC plugin for engineering teams - 72 agents, 329 skills, 99 legacy command shims, reusable hooks, rules, MCP conventions, and operator workflows for Claude Code plus adjacent agent harnesses",
@@ -333,16 +333,17 @@
       "droppedMirror": 1211,
       "warnings": [
         "SEC-02 examples/unified-memory/conformance.cjs at line 212: possible private-key-block (27 chars) [test fixture]",
+        "SEC-02 tests/hooks/capsule-recorder.test.js at line 51: possible github-token (40 chars) [test fixture]",
         "SEC-02 tests/hooks/governance-capture.test.js at line 42: possible openai-project (28 chars) [test fixture]",
         "SEC-02 tests/hooks/governance-capture.test.js at line 48: possible private-key-block (31 chars) [test fixture]",
         "SEC-02 tests/hooks/governance-capture.test.js at line 54: possible github-token (40 chars) [test fixture]",
         "SEC-02 tests/hooks/pre-bash-commit-quality.test.js at line 229: possible github-token (40 chars) [test fixture]",
         "SEC-02 tests/hooks/pre-bash-commit-quality.test.js at line 233: possible aws-access-key (20 chars) [test fixture]",
         "SEC-02 tests/hooks/pre-bash-commit-quality.test.js at line 255: possible github-token (40 chars) [test fixture]",
-        "SEC-02 tests/hooks/session-activity-tracker-git-preview.test.js at line 265: possible private-key-block (27 chars) [test fixture]",
-        "SEC-02 tests/hooks/session-activity-tracker-git-preview.test.js at line 269: possible private-key-block (27 chars) [test fixture]",
+        "SEC-02 tests/hooks/session-activity-tracker-git-preview.test.js at line 284: possible private-key-block (27 chars) [test fixture]",
+        "SEC-02 tests/hooks/session-activity-tracker-git-preview.test.js at line 288: possible private-key-block (27 chars) [test fixture]",
         "SEC-02 tests/hooks/session-activity-tracker-output.test.js at line 110: possible private-key-block (31 chars) [test fixture]",
-        "SEC-02 tests/lib/capsule-recording.test.js at line 48: possible github-token (40 chars) [test fixture]",
+        "SEC-02 tests/lib/capsule-recording.test.js at line 49: possible github-token (40 chars) [test fixture]",
         "SEC-02 tests/lib/memory-vault.test.js at line 492: possible private-key-block (27 chars) [test fixture]",
         "SEC-02 tests/scripts/codex-hooks.test.js at line 366: possible private-key-block (27 chars) [test fixture]",
         "SEC-02 tests/scripts/codex-hooks.test.js at line 367: possible private-key-block (31 chars) [test fixture]"
@@ -3342,8 +3343,8 @@
           "description": "Development conventions and patterns for ECC. JavaScript project with conventional commits."
         }
       ],
-      "stars": 325847,
-      "pushedAt": "2026-12-21T04:56:54Z",
+      "stars": 326091,
+      "pushedAt": "2026-12-21T15:01:55Z",
       "createdAt": "2026-01-18T00:51:51Z",
       "license": "MIT",
       "isFork": false,
@@ -4046,7 +4047,7 @@
       "isFork": false,
       "isDerivative": false,
       "stale": false,
-      "score": 0.743
+      "score": 0.742
     },
     {
       "slug": "apollo-mcp-plugin",
@@ -4350,14 +4351,14 @@
           "description": "Configures the Aikido plugin by signing the user in through the MCP login tool and verifying the MCP server. Use when the user wants to set up or verify the Aikido plugin, after installing it, when aikido mcp tool call fails or is unavailable, or when the user wants to switch Aikido accounts or re-authenticate."
         }
       ],
-      "stars": 18,
+      "stars": 19,
       "pushedAt": "2026-11-20T10:28:41Z",
       "createdAt": "2026-02-27T14:09:04Z",
       "license": null,
       "isFork": false,
       "isDerivative": false,
       "stale": false,
-      "score": 0.575
+      "score": 0.577
     }
   ]
 }
