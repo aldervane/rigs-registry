@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-22T00:33:56.755Z",
+  "generatedAt": "2026-12-22T13:59:14.961Z",
   "marketplace": "rigs",
   "registryRepo": "redyasar10-web/rigs-registry",
   "topic": "claude-rig",
@@ -300,14 +300,14 @@
           "description": "When the user wants to create video with AI tools or code, or asks which approach to use (screen recording, AI avatar, generated, or templated) or how to make videos repeatably: product demos, AI generation (Veo, Sora, HeyGen), programmatic video with Remotion. For what to post, see social. For video ads, see ad-creative."
         }
       ],
-      "stars": 67631,
+      "stars": 67751,
       "pushedAt": "2026-12-22T00:21:22Z",
       "createdAt": "2026-01-15T19:45:23Z",
       "license": "MIT",
       "isFork": false,
       "isDerivative": false,
       "stale": false,
-      "score": 0.887
+      "score": 0.886
     },
     {
       "slug": "everything-claude-code",
@@ -316,8 +316,8 @@
       "name": "ECC",
       "tier": "A",
       "listable": true,
-      "publishSha": "2cf567c031dc11b42375b90924b6bbeed6bed43e",
-      "headSha": "2cf567c031dc11b42375b90924b6bbeed6bed43e",
+      "publishSha": "40de59afeb0e345d880c9847ee7e4abaf77a918e",
+      "headSha": "40de59afeb0e345d880c9847ee7e4abaf77a918e",
       "servingStale": false,
       "health": "ok",
       "description": "Harness-native ECC plugin for engineering teams - 72 agents, 329 skills, 99 legacy command shims, reusable hooks, rules, MCP conventions, and operator workflows for Claude Code plus adjacent agent harnesses",
@@ -3343,8 +3343,8 @@
           "description": "Development conventions and patterns for ECC. JavaScript project with conventional commits."
         }
       ],
-      "stars": 326307,
-      "pushedAt": "2026-12-22T00:03:02Z",
+      "stars": 326623,
+      "pushedAt": "2026-12-22T11:17:20Z",
       "createdAt": "2026-01-18T00:51:51Z",
       "license": "MIT",
       "isFork": false,
@@ -4164,13 +4164,13 @@
         }
       ],
       "stars": 25,
-      "pushedAt": "2026-12-21T17:52:17Z",
+      "pushedAt": "2026-12-22T00:50:25Z",
       "createdAt": "2025-09-12T15:32:54Z",
       "license": "Apache-2.0",
       "isFork": false,
       "isDerivative": false,
       "stale": false,
-      "score": 0.708
+      "score": 0.707
     },
     {
       "slug": "agentforce-adlc",
