@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-21T15:17:55.335Z",
+  "generatedAt": "2026-12-22T00:33:56.755Z",
   "marketplace": "rigs",
   "registryRepo": "redyasar10-web/rigs-registry",
   "topic": "claude-rig",
@@ -11,8 +11,8 @@
       "name": "marketingskills",
       "tier": "A",
       "listable": true,
-      "publishSha": "90606af73c0848bc7d86e011a2e305c83961e0b3",
-      "headSha": "90606af73c0848bc7d86e011a2e305c83961e0b3",
+      "publishSha": "52e78c716af775e50b80f72025413872aa0b09b5",
+      "headSha": "52e78c716af775e50b80f72025413872aa0b09b5",
       "servingStale": false,
       "health": "ok",
       "description": "Marketing skills for AI agents — conversion optimization, copywriting, SEO, paid ads, ad creative, and growth",
@@ -300,14 +300,14 @@
           "description": "When the user wants to create video with AI tools or code, or asks which approach to use (screen recording, AI avatar, generated, or templated) or how to make videos repeatably: product demos, AI generation (Veo, Sora, HeyGen), programmatic video with Remotion. For what to post, see social. For video ads, see ad-creative."
         }
       ],
-      "stars": 67555,
-      "pushedAt": "2026-12-17T20:00:15Z",
+      "stars": 67631,
+      "pushedAt": "2026-12-22T00:21:22Z",
       "createdAt": "2026-01-15T19:45:23Z",
       "license": "MIT",
       "isFork": false,
       "isDerivative": false,
       "stale": false,
-      "score": 0.884
+      "score": 0.887
     },
     {
       "slug": "everything-claude-code",
@@ -316,8 +316,8 @@
       "name": "ECC",
       "tier": "A",
       "listable": true,
-      "publishSha": "08f738b77c34b0d0bd652a035cf755607b7479db",
-      "headSha": "08f738b77c34b0d0bd652a035cf755607b7479db",
+      "publishSha": "2cf567c031dc11b42375b90924b6bbeed6bed43e",
+      "headSha": "2cf567c031dc11b42375b90924b6bbeed6bed43e",
       "servingStale": false,
       "health": "ok",
       "description": "Harness-native ECC plugin for engineering teams - 72 agents, 329 skills, 99 legacy command shims, reusable hooks, rules, MCP conventions, and operator workflows for Claude Code plus adjacent agent harnesses",
@@ -3343,8 +3343,8 @@
           "description": "Development conventions and patterns for ECC. JavaScript project with conventional commits."
         }
       ],
-      "stars": 326091,
-      "pushedAt": "2026-12-21T15:01:55Z",
+      "stars": 326307,
+      "pushedAt": "2026-12-22T00:03:02Z",
       "createdAt": "2026-01-18T00:51:51Z",
       "license": "MIT",
       "isFork": false,
@@ -4116,7 +4116,7 @@
       "isFork": false,
       "isDerivative": false,
       "stale": false,
-      "score": 0.719
+      "score": 0.718
     },
     {
       "slug": "alloydb",
@@ -4125,8 +4125,8 @@
       "name": "alloydb-plugin",
       "tier": "A",
       "listable": true,
-      "publishSha": "8c4d2db5bed616f84a8efec6e2cfe0abeca15900",
-      "headSha": "8c4d2db5bed616f84a8efec6e2cfe0abeca15900",
+      "publishSha": "7e9f5a205983cf6d13efa82d56bc934d96cd82af",
+      "headSha": "7e9f5a205983cf6d13efa82d56bc934d96cd82af",
       "servingStale": false,
       "health": "ok",
       "description": "Create, connect, and interact with an AlloyDB for PostgreSQL database and data.",
@@ -4164,13 +4164,13 @@
         }
       ],
       "stars": 25,
-      "pushedAt": "2026-12-19T16:23:13Z",
+      "pushedAt": "2026-12-21T17:52:17Z",
       "createdAt": "2025-09-12T15:32:54Z",
       "license": "Apache-2.0",
       "isFork": false,
       "isDerivative": false,
       "stale": false,
-      "score": 0.707
+      "score": 0.708
     },
     {
       "slug": "agentforce-adlc",
@@ -4259,8 +4259,8 @@
       "name": "alloydb-omni-plugin",
       "tier": "A",
       "listable": true,
-      "publishSha": "d74da86e60ea70559605a07134ea1f8134134f13",
-      "headSha": "d74da86e60ea70559605a07134ea1f8134134f13",
+      "publishSha": "e6e50ea6d0d2f6391a022e0b977bdd17392c1c8a",
+      "headSha": "e6e50ea6d0d2f6391a022e0b977bdd17392c1c8a",
       "servingStale": false,
       "health": "ok",
       "description": "Create, connect, and interact with an AlloyDB Omni database and data.",
@@ -4291,13 +4291,13 @@
         }
       ],
       "stars": 4,
-      "pushedAt": "2026-12-19T00:57:23Z",
+      "pushedAt": "2026-12-21T17:52:03Z",
       "createdAt": "2026-03-02T14:34:46Z",
       "license": "Apache-2.0",
       "isFork": false,
       "isDerivative": false,
       "stale": false,
-      "score": 0.604
+      "score": 0.605
     },
     {
       "slug": "aikido-claude-plugin",

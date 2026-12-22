@@ -18,7 +18,7 @@
       "source": {
         "source": "url",
         "url": "https://github.com/coreyhaines31/marketingskills.git",
-        "sha": "90606af73c0848bc7d86e011a2e305c83961e0b3"
+        "sha": "52e78c716af775e50b80f72025413872aa0b09b5"
       }
     },
     {
@@ -32,7 +32,7 @@
       "source": {
         "source": "url",
         "url": "https://github.com/affaan-m/ECC.git",
-        "sha": "08f738b77c34b0d0bd652a035cf755607b7479db"
+        "sha": "2cf567c031dc11b42375b90924b6bbeed6bed43e"
       }
     },
     {
@@ -74,7 +74,7 @@
       "source": {
         "source": "url",
         "url": "https://github.com/GoogleCloudPlatform/alloydb-plugin.git",
-        "sha": "8c4d2db5bed616f84a8efec6e2cfe0abeca15900"
+        "sha": "7e9f5a205983cf6d13efa82d56bc934d96cd82af"
       }
     },
     {
@@ -102,7 +102,7 @@
       "source": {
         "source": "url",
         "url": "https://github.com/GoogleCloudPlatform/alloydb-omni-plugin.git",
-        "sha": "d74da86e60ea70559605a07134ea1f8134134f13"
+        "sha": "e6e50ea6d0d2f6391a022e0b977bdd17392c1c8a"
       }
     },
     {
