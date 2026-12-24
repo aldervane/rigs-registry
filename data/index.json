@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-24T06:02:32.845Z",
+  "generatedAt": "2026-12-24T13:51:48.499Z",
   "marketplace": "rigs",
   "registryRepo": "redyasar10-web/rigs-registry",
   "topic": "claude-rig",
@@ -300,14 +300,14 @@
           "description": "When the user wants to create video with AI tools or code, or asks which approach to use (screen recording, AI avatar, generated, or templated) or how to make videos repeatably: product demos, AI generation (Veo, Sora, HeyGen), programmatic video with Remotion. For what to post, see social. For video ads, see ad-creative."
         }
       ],
-      "stars": 68172,
+      "stars": 68237,
       "pushedAt": "2026-12-22T00:21:22Z",
       "createdAt": "2026-01-15T19:45:23Z",
       "license": "MIT",
       "isFork": false,
       "isDerivative": false,
       "stale": false,
-      "score": 0.886
+      "score": 0.885
     },
     {
       "slug": "everything-claude-code",
@@ -3343,7 +3343,7 @@
           "description": "Development conventions and patterns for ECC. JavaScript project with conventional commits."
         }
       ],
-      "stars": 327571,
+      "stars": 327692,
       "pushedAt": "2026-12-23T12:51:01Z",
       "createdAt": "2026-01-18T00:51:51Z",
       "license": "MIT",
@@ -4250,7 +4250,7 @@
       "isFork": false,
       "isDerivative": false,
       "stale": false,
-      "score": 0.678
+      "score": 0.677
     },
     {
       "slug": "alloydb-omni",
