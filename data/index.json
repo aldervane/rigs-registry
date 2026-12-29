@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-29T07:05:00.750Z",
+  "generatedAt": "2026-12-29T19:56:57.935Z",
   "marketplace": "rigs",
   "registryRepo": "redyasar10-web/rigs-registry",
   "topic": "claude-rig",
@@ -11,8 +11,8 @@
       "name": "marketingskills",
       "tier": "A",
       "listable": true,
-      "publishSha": "52e78c716af775e50b80f72025413872aa0b09b5",
-      "headSha": "52e78c716af775e50b80f72025413872aa0b09b5",
+      "publishSha": "47035bbd89c1b472dc54c011189d234d68e9c234",
+      "headSha": "47035bbd89c1b472dc54c011189d234d68e9c234",
       "servingStale": false,
       "health": "ok",
       "description": "Marketing skills for AI agents — conversion optimization, copywriting, SEO, paid ads, ad creative, and growth",
@@ -300,14 +300,14 @@
           "description": "When the user wants to create video with AI tools or code, or asks which approach to use (screen recording, AI avatar, generated, or templated) or how to make videos repeatably: product demos, AI generation (Veo, Sora, HeyGen), programmatic video with Remotion. For what to post, see social. For video ads, see ad-creative."
         }
       ],
-      "stars": 69185,
-      "pushedAt": "2026-12-25T20:59:32Z",
+      "stars": 69397,
+      "pushedAt": "2026-12-29T08:53:44Z",
       "createdAt": "2026-01-15T19:45:23Z",
       "license": "MIT",
       "isFork": false,
       "isDerivative": false,
       "stale": false,
-      "score": 0.886
+      "score": 0.887
     },
     {
       "slug": "everything-claude-code",
@@ -3343,7 +3343,7 @@
           "description": "Development conventions and patterns for ECC. JavaScript project with conventional commits."
         }
       ],
-      "stars": 331249,
+      "stars": 331647,
       "pushedAt": "2026-12-29T00:17:44Z",
       "createdAt": "2026-01-18T00:51:51Z",
       "license": "MIT",
