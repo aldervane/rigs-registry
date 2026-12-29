@@ -32,7 +32,7 @@
       "source": {
         "source": "url",
         "url": "https://github.com/affaan-m/ECC.git",
-        "sha": "c142035b501b4168681223f6ad3417e30ea6a594"
+        "sha": "b5aa19e15c8fd370319ea22f8d1104d42aa0af34"
       }
     },
     {
@@ -46,7 +46,7 @@
       "source": {
         "source": "url",
         "url": "https://github.com/endorlabs/ai-plugins.git",
-        "sha": "86ef52d3b08c7f62c3db9efbba59f7d4e45d3994"
+        "sha": "e47253649ac8af6bb480d80809e29395f47a9036"
       }
     },
     {
@@ -74,7 +74,7 @@
       "source": {
         "source": "url",
         "url": "https://github.com/GoogleCloudPlatform/alloydb-plugin.git",
-        "sha": "7e9f5a205983cf6d13efa82d56bc934d96cd82af"
+        "sha": "23ec2baff05379afa220e337aa223b05d95bc779"
       }
     },
     {
