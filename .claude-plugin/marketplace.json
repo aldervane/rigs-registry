@@ -32,7 +32,7 @@
       "source": {
         "source": "url",
         "url": "https://github.com/affaan-m/ECC.git",
-        "sha": "b5aa19e15c8fd370319ea22f8d1104d42aa0af34"
+        "sha": "e6e43109fa6c1226ccdfa479bb968d3fa311b21e"
       }
     },
     {
@@ -46,7 +46,7 @@
       "source": {
         "source": "url",
         "url": "https://github.com/endorlabs/ai-plugins.git",
-        "sha": "e47253649ac8af6bb480d80809e29395f47a9036"
+        "sha": "6f3d737be9e0f82081ae4507eaf0954ed240969f"
       }
     },
     {
