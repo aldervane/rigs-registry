@@ -275,11 +275,11 @@
     "affaan-m/ECC": {
       "health": "ok",
       "consecutiveFailures": 0,
-      "lastGoodSha": "e6e43109fa6c1226ccdfa479bb968d3fa311b21e",
-      "lastGoodAt": "2026-12-30T19:30:35.171Z",
-      "lastSeenPush": "2026-12-30T16:17:01Z",
+      "lastGoodSha": "e9d7b7fea1f123b175ae11730b3ddb9af27930d9",
+      "lastGoodAt": "2026-12-31T19:49:50.495Z",
+      "lastSeenPush": "2026-12-31T08:57:08Z",
       "firstIndexedAt": "2026-07-26T23:33:45.359Z",
-      "lastCheckedAt": "2026-12-30T19:30:35.171Z",
+      "lastCheckedAt": "2026-12-31T19:49:50.495Z",
       "goneAt": null,
       "componentHashes": [
         "cbe6b3792b86b15d8b44450715b35ee59b81476d64a1653b9c729527347be4fb",
