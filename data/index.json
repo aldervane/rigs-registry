@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-31T19:49:50.495Z",
+  "generatedAt": "2027-01-01T06:53:02.479Z",
   "marketplace": "rigs",
   "registryRepo": "redyasar10-web/rigs-registry",
   "topic": "claude-rig",
@@ -300,14 +300,14 @@
           "description": "When the user wants to create video with AI tools or code, or asks which approach to use (screen recording, AI avatar, generated, or templated) or how to make videos repeatably: product demos, AI generation (Veo, Sora, HeyGen), programmatic video with Remotion. For what to post, see social. For video ads, see ad-creative."
         }
       ],
-      "stars": 70361,
+      "stars": 70435,
       "pushedAt": "2026-12-29T08:53:44Z",
       "createdAt": "2026-01-15T19:45:23Z",
       "license": "MIT",
       "isFork": false,
       "isDerivative": false,
       "stale": false,
-      "score": 0.887
+      "score": 0.886
     },
     {
       "slug": "everything-claude-code",
@@ -316,8 +316,8 @@
       "name": "ECC",
       "tier": "A",
       "listable": true,
-      "publishSha": "e9d7b7fea1f123b175ae11730b3ddb9af27930d9",
-      "headSha": "e9d7b7fea1f123b175ae11730b3ddb9af27930d9",
+      "publishSha": "7764fe5576f6f9bafc03b2d89421a3c3fa4cf9a3",
+      "headSha": "7764fe5576f6f9bafc03b2d89421a3c3fa4cf9a3",
       "servingStale": false,
       "health": "ok",
       "description": "Harness-native ECC plugin for engineering teams - 72 agents, 329 skills, 99 legacy command shims, reusable hooks, rules, MCP conventions, and operator workflows for Claude Code plus adjacent agent harnesses",
@@ -3343,14 +3343,14 @@
           "description": "Development conventions and patterns for ECC. JavaScript project with conventional commits."
         }
       ],
-      "stars": 332639,
-      "pushedAt": "2026-12-31T08:57:08Z",
+      "stars": 332803,
+      "pushedAt": "2027-01-01T06:43:09Z",
       "createdAt": "2026-01-18T00:51:51Z",
       "license": "MIT",
       "isFork": false,
       "isDerivative": false,
       "stale": false,
-      "score": 0.847
+      "score": 0.848
     },
     {
       "slug": "ai-plugins",
