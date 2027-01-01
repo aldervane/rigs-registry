@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-01T06:53:02.479Z",
+  "generatedAt": "2027-01-01T19:51:21.723Z",
   "marketplace": "rigs",
   "registryRepo": "redyasar10-web/rigs-registry",
   "topic": "claude-rig",
@@ -300,7 +300,7 @@
           "description": "When the user wants to create video with AI tools or code, or asks which approach to use (screen recording, AI avatar, generated, or templated) or how to make videos repeatably: product demos, AI generation (Veo, Sora, HeyGen), programmatic video with Remotion. For what to post, see social. For video ads, see ad-creative."
         }
       ],
-      "stars": 70435,
+      "stars": 70559,
       "pushedAt": "2026-12-29T08:53:44Z",
       "createdAt": "2026-01-15T19:45:23Z",
       "license": "MIT",
@@ -316,20 +316,20 @@
       "name": "ECC",
       "tier": "A",
       "listable": true,
-      "publishSha": "7764fe5576f6f9bafc03b2d89421a3c3fa4cf9a3",
-      "headSha": "7764fe5576f6f9bafc03b2d89421a3c3fa4cf9a3",
+      "publishSha": "d2ea884e813acaef74362f09a53f4a5d6626ecdd",
+      "headSha": "d2ea884e813acaef74362f09a53f4a5d6626ecdd",
       "servingStale": false,
       "health": "ok",
-      "description": "Harness-native ECC plugin for engineering teams - 72 agents, 329 skills, 99 legacy command shims, reusable hooks, rules, MCP conventions, and operator workflows for Claude Code plus adjacent agent harnesses",
+      "description": "Harness-native ECC plugin for engineering teams - 72 agents, 330 skills, 99 legacy command shims, reusable hooks, rules, MCP conventions, and operator workflows for Claude Code plus adjacent agent harnesses",
       "counts": {
-        "skill": 332,
+        "skill": 333,
         "agent": 149,
         "command": 115,
         "hook": 2,
         "mcp": 1
       },
-      "componentTotal": 599,
-      "rawFileCount": 2019,
+      "componentTotal": 600,
+      "rawFileCount": 2020,
       "droppedMirror": 1211,
       "warnings": [
         "SEC-02 examples/unified-memory/conformance.cjs at line 212: possible private-key-block (27 chars) [test fixture]",
@@ -1391,6 +1391,11 @@
           "kind": "skill",
           "name": "article-writing",
           "description": "Write articles, guides, blog posts, tutorials, newsletter issues, and other long-form content in a distinctive voice derived from supplied examples or brand guidance. Use when the user wants polished written content longer than a paragraph, especially when voice consistency, structure, and credibility matter."
+        },
+        {
+          "kind": "skill",
+          "name": "audio-plugin-state-recall",
+          "description": "Use when building, changing or reviewing an audio plug-in (VST3, with JUCE, DPF or another kit) to make sure its knobs and its sound come back after a project is saved, closed and reopened."
         },
         {
           "kind": "skill",
@@ -3343,8 +3348,8 @@
           "description": "Development conventions and patterns for ECC. JavaScript project with conventional commits."
         }
       ],
-      "stars": 332803,
-      "pushedAt": "2027-01-01T06:43:09Z",
+      "stars": 333060,
+      "pushedAt": "2027-01-01T14:37:42Z",
       "createdAt": "2026-01-18T00:51:51Z",
       "license": "MIT",
       "isFork": false,
@@ -4109,14 +4114,14 @@
           "description": "Prepare and load Apollo contacts into a sequence with staged approvals. Use when finding sequence candidates, selecting a sending account, enriching or saving contacts, enrolling contacts, activating a sequence, or sending outreach."
         }
       ],
-      "stars": 47,
+      "stars": 48,
       "pushedAt": "2026-12-08T09:01:56Z",
       "createdAt": "2026-02-19T10:47:36Z",
       "license": "MIT",
       "isFork": false,
       "isDerivative": false,
       "stale": false,
-      "score": 0.716
+      "score": 0.717
     },
     {
       "slug": "alloydb",
@@ -4358,7 +4363,7 @@
       "isFork": false,
       "isDerivative": false,
       "stale": false,
-      "score": 0.573
+      "score": 0.572
     }
   ]
 }

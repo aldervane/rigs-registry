@@ -275,11 +275,11 @@
     "affaan-m/ECC": {
       "health": "ok",
       "consecutiveFailures": 0,
-      "lastGoodSha": "7764fe5576f6f9bafc03b2d89421a3c3fa4cf9a3",
-      "lastGoodAt": "2027-01-01T06:53:02.479Z",
-      "lastSeenPush": "2027-01-01T06:43:09Z",
+      "lastGoodSha": "d2ea884e813acaef74362f09a53f4a5d6626ecdd",
+      "lastGoodAt": "2027-01-01T19:51:21.723Z",
+      "lastSeenPush": "2027-01-01T14:37:42Z",
       "firstIndexedAt": "2026-07-26T23:33:45.359Z",
-      "lastCheckedAt": "2027-01-01T06:53:02.479Z",
+      "lastCheckedAt": "2027-01-01T19:51:21.723Z",
       "goneAt": null,
       "componentHashes": [
         "cbe6b3792b86b15d8b44450715b35ee59b81476d64a1653b9c729527347be4fb",
@@ -491,6 +491,7 @@
         "1eaf93a70be4570622d00448b0e8364331946518648d13eac4bb37dcbf07b97e",
         "6c9a9946f74edaa2d873dde83ef912a58e5f30dbcee454085bba9c8f2a856472",
         "78d7d94eb2438d773fa694b26a13c609f067126c0a367423003332f9138e4984",
+        "bf429f368d35079e189cb2df86c7978e082b51cc159df4eccbe0ba04ae45f919",
         "19ed83d0e7ae3586025d716a7495c918563f30e78ec85863cdc3a42bfc613273",
         "8665b245742ac627d302bd48c9049e1ae36bcda41668513117d6dfbd4d3c39b5",
         "06c5b6290b1f81d0ba68e8964377ac616701bab8d5d8fc489be748281b889dc3",
