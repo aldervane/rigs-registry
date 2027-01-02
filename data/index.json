@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-02T06:11:17.838Z",
+  "generatedAt": "2027-01-02T13:42:59.840Z",
   "marketplace": "rigs",
   "registryRepo": "redyasar10-web/rigs-registry",
   "topic": "claude-rig",
@@ -300,7 +300,7 @@
           "description": "When the user wants to create video with AI tools or code, or asks which approach to use (screen recording, AI avatar, generated, or templated) or how to make videos repeatably: product demos, AI generation (Veo, Sora, HeyGen), programmatic video with Remotion. For what to post, see social. For video ads, see ad-creative."
         }
       ],
-      "stars": 70634,
+      "stars": 70698,
       "pushedAt": "2026-12-29T08:53:44Z",
       "createdAt": "2026-01-15T19:45:23Z",
       "license": "MIT",
@@ -316,8 +316,8 @@
       "name": "ECC",
       "tier": "A",
       "listable": true,
-      "publishSha": "d2ea884e813acaef74362f09a53f4a5d6626ecdd",
-      "headSha": "d2ea884e813acaef74362f09a53f4a5d6626ecdd",
+      "publishSha": "fabe4001e3bbba12c6af52607862462c5c40938d",
+      "headSha": "fabe4001e3bbba12c6af52607862462c5c40938d",
       "servingStale": false,
       "health": "ok",
       "description": "Harness-native ECC plugin for engineering teams - 72 agents, 330 skills, 99 legacy command shims, reusable hooks, rules, MCP conventions, and operator workflows for Claude Code plus adjacent agent harnesses",
@@ -3348,14 +3348,14 @@
           "description": "Development conventions and patterns for ECC. JavaScript project with conventional commits."
         }
       ],
-      "stars": 333259,
-      "pushedAt": "2027-01-01T14:37:42Z",
+      "stars": 333446,
+      "pushedAt": "2027-01-02T13:16:29Z",
       "createdAt": "2026-01-18T00:51:51Z",
       "license": "MIT",
       "isFork": false,
       "isDerivative": false,
       "stale": false,
-      "score": 0.847
+      "score": 0.848
     },
     {
       "slug": "ai-plugins",
@@ -4121,7 +4121,7 @@
       "isFork": false,
       "isDerivative": false,
       "stale": false,
-      "score": 0.717
+      "score": 0.716
     },
     {
       "slug": "alloydb",
@@ -4302,7 +4302,7 @@
       "isFork": false,
       "isDerivative": false,
       "stale": false,
-      "score": 0.601
+      "score": 0.6
     },
     {
       "slug": "aikido-claude-plugin",
